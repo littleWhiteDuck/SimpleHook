@@ -751,4 +751,5 @@ Mantenha o botão de mais premido: selecionar app sem modelo</string>
     <string name="record_intent_key_format">Chave: %1$s</string>
     <string name="record_intent_value_to_string_format">Valor (toString): %1$s</string>
     <string name="record_intent_separator">=============================</string>
+    <string name="config_sync_partial">Guardado na base de dados, mas a sincronização externa falhou. Guarde novamente para tentar de novo.</string>
 </resources>
