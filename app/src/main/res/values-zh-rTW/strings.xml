@@ -126,6 +126,7 @@
         <item>中文（繁體）</item>
         <item>English</item>
         <item>Português (Brasil)</item>
+        <item>Português (Portugal)</item>
     </string-array>
 
     <string name="main_share_config_cancel">取消</string>

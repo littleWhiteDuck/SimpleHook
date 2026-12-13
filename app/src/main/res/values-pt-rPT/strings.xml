@@ -134,6 +134,8 @@ Pode tentar assiná-lo manualmente com o MT Manager ou uma ferramenta semelhante
         <item>中文（简体）</item>
         <item>中文（繁體）</item>
         <item>English</item>
+        <item>Português (Brasil)</item>
+        <item>Português (Portugal)</item>
     </string-array>
     <string-array name="main_settings_left_config_select_item">
         <item>Verificar apps do utilizador</item>
