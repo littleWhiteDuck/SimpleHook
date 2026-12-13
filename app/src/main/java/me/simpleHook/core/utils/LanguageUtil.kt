@@ -26,15 +26,17 @@ object LanguageUtil {
     private const val TAG = "LanguageUtil"
 
     /**
-     * 支持简体中文、繁体中文、英语和巴西葡萄牙语
+     * 支持简体中文、繁体中文、英语、巴西葡萄牙语和欧洲葡萄牙语
      */
-    private val supportLanguage: HashMap<String, Locale> = object : HashMap<String, Locale>(4) {
+    private val supportLanguage: HashMap<String, Locale> = object : HashMap<String, Locale>(5) {
         init {
             put(Locale.SIMPLIFIED_CHINESE.toString(), Locale.SIMPLIFIED_CHINESE)
             put(Locale.TRADITIONAL_CHINESE.toString(), Locale.TRADITIONAL_CHINESE)
             put(Locale.ENGLISH.toString(), Locale.ENGLISH)
             val brazilianPortuguese = Locale.forLanguageTag("pt-BR")
             put(brazilianPortuguese.toString(), brazilianPortuguese)
+            val europeanPortuguese = Locale.forLanguageTag("pt-PT")
+            put(europeanPortuguese.toString(), europeanPortuguese)
         }
     }
 

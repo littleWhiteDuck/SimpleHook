@@ -157,6 +157,7 @@
         <item>中文（繁體）</item>
         <item>English</item>
         <item>Português (Brasil)</item>
+        <item>Português (Portugal)</item>
     </string-array>
 
     <string-array name="main_settings_language_item_values" translatable="false">
@@ -165,6 +166,7 @@
         <item>zh_TW</item>
         <item>en</item>
         <item>pt_BR</item>
+        <item>pt_PT</item>
     </string-array>
 
     <string-array name="main_settings_left_config_select_item">
